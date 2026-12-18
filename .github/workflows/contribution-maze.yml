@@ -1,4 +1,4 @@
-name: Refresh contribution maze
+name: Refresh profile activity
 on:
   schedule:
     - cron: '37 4 * * *'
@@ -23,13 +23,13 @@ jobs:
       - name: Publish changed calendar
         shell: bash
         run: |
-          if git diff --quiet -- blackgate-contribution-maze.svg; then
+          if git diff --quiet -- blackgate-contribution-maze.svg blackgate-github-stats.svg blackgate-activity-graph.svg; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- blackgate-contribution-maze.svg
-          git commit -m 'Refresh public contribution maze'
+          git add -- blackgate-contribution-maze.svg blackgate-github-stats.svg blackgate-activity-graph.svg
+          git commit -m 'Refresh public GitHub activity'
           if ! git push origin HEAD:main; then
             git pull --rebase origin main
             git push origin HEAD:main
