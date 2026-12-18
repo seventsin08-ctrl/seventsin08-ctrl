@@ -1,0 +1,28 @@
+name: Refresh contribution maze
+on:
+  schedule:
+    - cron: '37 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: blackgate-contribution-maze
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 scripts/generate-contribution-maze.py
+      - name: Publish changed calendar
+        shell: bash
+        run: |
+          if git diff --quiet -- blackgate-contribution-maze.svg; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- blackgate-contribution-maze.svg
+          git commit -m 'Refresh public contribution maze'
+          git push origin HEAD:main
