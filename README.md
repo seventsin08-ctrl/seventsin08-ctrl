@@ -53,6 +53,8 @@ I also work on quotation and booking flows, product catalog updates, motion grap
 
 `GitHub` · `VS Code` · `Render` · `cPanel` · `Canva` · `CapCut` · `Alight Motion` · `Miro`
 
+![Vibe Coder badge](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/0646c1731f144a090ce316a7a0909be6a29024c5/blackgate-vibe-coder.svg)
+
 ## ◫ GitHub stats
 
 ![Public contributions, active streak, and longest streak, based on the displayed GitHub calendar.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/main/blackgate-github-stats.svg)
