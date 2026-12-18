@@ -63,9 +63,9 @@ I also work on quotation and booking flows, product catalog updates, motion grap
 
 ## ▥ Commit activity
 
-![Public GitHub contribution calendar heatmap, including activity beyond commits.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/014e06448c8deea783c5f2e97be064a9f750525e/blackgate-commit-activity.svg)
+![Animated arcade maze on my public GitHub contribution calendar](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/main/blackgate-contribution-maze.svg)
 
-The cards are a snapshot from December 18, 2026. [See the live GitHub contribution calendar](https://github.com/seventsin08-ctrl#contribution-activity).
+The maze redraws from my public GitHub calendar. The stats and weekly graph above are a December 18, 2026 snapshot. [See my live contribution calendar](https://github.com/seventsin08-ctrl#contribution-activity).
 
 ## ★ Philosophy
 
