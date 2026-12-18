@@ -21,7 +21,7 @@
       <code>HTML</code> &nbsp; <code>CSS</code> &nbsp; <code>JavaScript</code> &nbsp; <code>Android</code>
     </td>
     <td width="28%" align="center" valign="middle">
-      <a href="https://blackgateofficialwebsite.onrender.com/"><img src="https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/de2df9a531361fb63aefe8d719b97e14bafefff8/blackgate-logo-white.svg" width="100%" alt="White BlackGate monogram"></a>
+      <a href="https://blackgateofficialwebsite.onrender.com/"><img src="https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/fe078568cca5ede36b3d9d3c7ceb635cf4137452/blackgate-vertical-contours.svg" width="100%" alt="BlackGate logo over vertical contour lines"></a>
     </td>
   </tr>
 </table>
