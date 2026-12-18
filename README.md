@@ -1,4 +1,4 @@
-![Cinematic grayscale BlackGate banner](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/839501b33af3930dcd30dbbb3539517aca789091/blackgate-editorial-hero.svg)
+![BlackGate monogram with tech pioneers in a fictional grayscale painting](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/93066f79c1222d6bda31dc3f46782547bdfd0f83/blackgate-tech-pioneers-hero.svg)
 
 <table width="100%">
   <tr>
