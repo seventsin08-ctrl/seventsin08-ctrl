@@ -14,7 +14,10 @@
   <tr>
     <td width="72%" align="left" valign="middle">
       <strong>Owner &amp; developer at BlackGate</strong><br><br>
-      I build websites, Android apps, and business tools that help small teams handle bookings, orders, and everyday work.<br><br>
+      I’m John Cristoph Mujal, a BS Information Technology student from Montalban, Rizal, and the founder of BlackGate. My background in sales, freelancing, and leading a video editing team taught me to listen to what people need before deciding what to build.<br><br>
+      At BlackGate, I build affordable websites, apps, and tools for small businesses. One of my projects is TeknoFix, a system that helps a repair shop manage bookings, send quotes, and track repairs through pickup. That’s the kind of work I enjoy most: taking something that’s a hassle to do every day and making it easier.<br><br>
+      Outside of tech, I used to play in a band. I still enjoy singing, playing guitar, ukulele, and piano, and telling stories through writing and video.<br><br>
+      <small>┊ ┊ ┊ ˚★⋆｡˚ &nbsp; · &nbsp; ˚｡⋆★˚ ┊ ┊ ┊</small><br><br>
       <code>HTML</code> &nbsp; <code>CSS</code> &nbsp; <code>JavaScript</code> &nbsp; <code>Android</code>
     </td>
     <td width="28%" align="center" valign="middle">
