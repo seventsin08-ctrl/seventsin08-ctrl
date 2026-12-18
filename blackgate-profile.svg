@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 646" role="img" aria-labelledby="title description">
+<title id="title">John Mujal · BlackGate</title><desc id="description">Developer portfolio. Websites, Android apps, and business tools. HTML, CSS, JavaScript, and Android.</desc>
+<defs><linearGradient id="edge" x2="0.85" y2="1"><stop stop-color="#707070"/><stop offset="1" stop-color="#262626"/></linearGradient><linearGradient id="metal"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e6e6e6"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient><radialGradient id="glow"><stop stop-color="#d0d0d0" stop-opacity=".31"/><stop offset="1" stop-color="#b0b0b0" stop-opacity="0"/></radialGradient><pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#2c2c2c"/></pattern><clipPath id="hero"><rect x="1" y="1" width="898" height="276" rx="22"/></clipPath></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.mono{font-family:monospace}.glow{animation:drift 9s ease-in-out infinite;transform-origin:450px 140px}.orbit{animation:float 6s ease-in-out infinite;transform-origin:450px 58px}.spark{animation:dim 5s ease-in-out infinite}@keyframes drift{50%{transform:translateX(80px) scale(1.08);opacity:.68}}@keyframes float{50%{transform:translateY(-5px)}}@keyframes dim{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.glow,.orbit,.spark{animation:none}}</style>
+<g clip-path="url(#hero)"><rect x="1" y="1" width="898" height="276" fill="#0b0b0b"/><rect width="900" height="280" fill="url(#mesh)" opacity=".58"/><ellipse class="glow" cx="415" cy="116" rx="410" ry="238" fill="url(#glow)"/><path d="M40 243h820M70 258h760M175 275l100-54m450 54-100-54" stroke="#5c5c5c" opacity=".25"/></g>
+<rect x="1" y="1" width="898" height="276" rx="22" fill="none" stroke="url(#edge)"/>
+<g class="orbit" fill="none" stroke="#dadada" stroke-width="2"><path d="m450 33 21 12v23l-21 12-21-12V45Z"/><path d="m450 43 12 7v13l-12 7-12-7V50Z"/></g>
+<text x="450" y="107" text-anchor="middle" class="mono" fill="#c1c1c1" font-size="14" letter-spacing="5">BLACKGATE / DEVELOPER PROFILE</text>
+<text x="450" y="177" text-anchor="middle" fill="url(#metal)" font-size="76" letter-spacing="-4" font-weight="800">John Mujal</text>
+<text x="450" y="216" text-anchor="middle" fill="#c9c9c9" font-size="21">Websites, Android apps, and business tools.</text>
+<circle class="spark" cx="412" cy="246" r="3" fill="#efefef"/><path d="M425 246h62" stroke="#696969"/>
+<text x="0" y="317" class="mono" fill="#adadad" font-size="15" letter-spacing="3">01 / FEATURED WORK</text>
+<g fill="#121212" stroke="#444"><rect x="1" y="332" width="554" height="166" rx="18"/><rect x="570" y="332" width="329" height="78" rx="15"/><rect x="570" y="420" width="329" height="78" rx="15"/></g>
+<path class="spark" d="M24 333h506m62 0h280m-280 88h280" stroke="#9c9c9c" opacity=".85"/>
+<text x="29" y="373" class="mono" fill="#aaa" font-size="14" letter-spacing="2">FLAGSHIP PROJECT</text>
+<text x="27" y="426" fill="#fafafa" font-size="49" font-weight="780" letter-spacing="-2">BlackGate</text>
+<text x="29" y="462" fill="#c5c5c5" font-size="19">Practical digital tools for small businesses.</text>
+<text x="590" y="366" fill="#eee" font-size="24" font-weight="700">Apple Launcher</text><text x="590" y="389" fill="#b6b6b6" font-size="16">Android · Custom themes</text>
+<text x="590" y="454" fill="#eee" font-size="24" font-weight="700">Tactical AI</text><text x="590" y="477" fill="#b6b6b6" font-size="16">JavaScript · Adaptive opponent</text>
+<text x="0" y="544" class="mono" fill="#adadad" font-size="15" letter-spacing="3">02 / TOOLKIT</text>
+<g fill="#141414" stroke="#555"><rect x="1" y="561" width="112" height="40" rx="20"/><rect x="124" y="561" width="92" height="40" rx="20"/><rect x="227" y="561" width="144" height="40" rx="20"/><rect x="382" y="561" width="127" height="40" rx="20"/></g>
+<g fill="#ddd" class="mono" font-size="16"><text x="57" y="587" text-anchor="middle">HTML</text><text x="170" y="587" text-anchor="middle">CSS</text><text x="299" y="587" text-anchor="middle">JavaScript</text><text x="445" y="587" text-anchor="middle">Android</text></g>
+<path d="M1 630h898" stroke="#4a4a4a"/>
+</svg>
