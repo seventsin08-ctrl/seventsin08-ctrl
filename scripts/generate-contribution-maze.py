@@ -6,6 +6,7 @@ from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 import random
+import re
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
@@ -13,6 +14,9 @@ class Calendar(HTMLParser):
     def __init__(self):
         super().__init__()
         self.days = {}
+        self.cell_ids = {}
+        self.labels = {}
+        self.current_label = None
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -20,7 +24,35 @@ class Calendar(HTMLParser):
             level = int(a["data-level"])
             if not 0 <= level <= 4:
                 raise ValueError("Unexpected contribution level")
-            self.days[date.fromisoformat(a["data-date"])] = level
+            day = date.fromisoformat(a["data-date"])
+            self.days[day] = level
+            self.cell_ids[day] = a.get("id")
+        if tag == "tool-tip":
+            self.current_label = a.get("for")
+
+    def handle_data(self, data):
+        if self.current_label:
+            key = self.current_label
+            self.labels[key] = self.labels.get(key, "") + data
+
+    def handle_endtag(self, tag):
+        if tag == "tool-tip":
+            self.current_label = None
+
+    def counts(self):
+        counts = {}
+        for day, level in self.days.items():
+            match = re.match(r"(No|[\d,]+) contributions? on ", self.labels.get(self.cell_ids[day], "").strip())
+            if not match:
+                if level:
+                    raise ValueError(f"Missing count for {day}; previous charts kept")
+                count = 0
+            else:
+                count = 0 if match[1] == "No" else int(match[1].replace(",", ""))
+            if (count > 0) != (level > 0):
+                raise ValueError(f"Inconsistent activity for {day}; previous charts kept")
+            counts[day] = count
+        return counts
 
 def render(days):
     if not 350 <= len(days) <= 380 or (max(days)-min(days)).days + 1 != len(days):
@@ -83,10 +115,65 @@ def render(days):
 </svg>
 '''
 
+
+def svg_card(height, title, body):
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="816" height="{height}" viewBox="0 0 816 {height}" role="img" aria-labelledby="title"><title id="title">{escape(title)}</title>
+<rect x=".5" y=".5" width="815" height="{height-1}" rx="14" fill="#101318" stroke="#39414b"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">{body}</g></svg>
+'''
+
+def svg_text(x, y, value, size=17, color="#f0f3f6", anchor="start", weight=400):
+    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" text-anchor="{anchor}" font-weight="{weight}">{escape(str(value))}</text>'
+
+def stats_card(counts):
+    all_days = sorted(counts)
+    n = sum(counts.values())
+    streak = longest = 0
+    for day in all_days:
+        streak = streak + 1 if counts[day] else 0
+        longest = max(longest, streak)
+    latest = all_days[-1]
+    end = latest if counts[latest] else latest - timedelta(days=1)
+    current = 0
+    while counts.get(end, 0) > 0:
+        current += 1
+        end -= timedelta(days=1)
+    days = lambda k: f"{k} day" + ("" if k == 1 else "s")
+    body = '<path d="M272 23v64M544 23v64" stroke="#39414b"/>'
+    for x, label, value in [(136,"Contributions",f"{n:,}"),(408,"Current streak",days(current)),(680,"Longest streak",days(longest))]:
+        body += svg_text(x,56,value,34,"#f7f8fa","middle",700)
+        body += svg_text(x,81,label,17,"#bbc4d0","middle")
+    body += svg_text(408,111, f"PUBLIC PROFILE  ·  DATA THROUGH {latest.isoformat()}",12,"#aab4c1","middle",600)
+    return svg_card(130,f"{n} contributions, {days(current)} current streak, {days(longest)} longest streak, through {latest.isoformat()}.",body)
+
+def weekly_card(counts):
+    first, latest = min(counts), max(counts)
+    first -= timedelta(days=(first.weekday()+1) % 7)
+    nw = (latest-first).days//7+1
+    step = 783/nw
+    bins = [0]*nw
+    ticks = []
+    for day, count in sorted(counts.items()):
+        i = (day-first).days//7
+        bins[i] += count
+        if day.day == 1 and 1 <= i < nw-2:
+            ticks.append(svg_text(round(17+i*step,1),120,day.strftime("%b"),12,"#aeb8c4"))
+    top = max(bins) or 1
+    body = '<path d="M16 95H800" stroke="#424b57"/>'
+    for i, value in enumerate(bins):
+        h = max(4, 68*value/top) if value else 2
+        x = 16+i*step
+        week = first+timedelta(days=7*i)
+        color = "#d3d9e0" if value else "#323a44"
+        body += f'<rect x="{x:.1f}" y="{95-h:.1f}" width="{step-4:.1f}" height="{h:.1f}" rx="2" fill="{color}"><title>Week of {week.isoformat()}: {value} contributions</title></rect>'
+    return svg_card(136,f"Weekly public GitHub contributions through {latest.isoformat()}.",body+''.join(ticks))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--html", type=Path, help="Test with a saved public calendar")
     ap.add_argument("--output", type=Path, default=Path("blackgate-contribution-maze.svg"))
+    ap.add_argument('--stats', type=Path, default=Path('blackgate-github-stats.svg'))
+    ap.add_argument('--graph', type=Path, default=Path('blackgate-activity-graph.svg'))
     args = ap.parse_args()
     if args.html:
         source = args.html.read_text(encoding="utf-8")
@@ -96,10 +183,14 @@ def main():
             source = response.read(2_000_000).decode("utf-8")
     cal = Calendar()
     cal.feed(source)
-    svg = render(cal.days)
-    ET.fromstring(svg)
-    args.output.write_text(svg,encoding="utf-8")
-    print(f"{len(cal.days)} dates through {max(cal.days)}")
+    maze = render(cal.days)
+    counts = cal.counts()
+    outputs = [(args.output, maze), (args.stats, stats_card(counts)), (args.graph, weekly_card(counts))]
+    for _, svg in outputs:
+        ET.fromstring(svg)
+    for target, svg in outputs:
+        target.write_text(svg, encoding="utf-8")
+    print(f"Verified three visuals: {sum(counts.values())} contributions across {len(counts)} dates, through {max(counts)}")
 
 if __name__ == "__main__":
     main()
