@@ -21,7 +21,8 @@
       <code>HTML</code> &nbsp; <code>CSS</code> &nbsp; <code>JavaScript</code> &nbsp; <code>Android</code>
     </td>
     <td width="28%" align="center" valign="middle">
-      <a href="https://blackgateofficialwebsite.onrender.com/"><img src="https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/fe078568cca5ede36b3d9d3c7ceb635cf4137452/blackgate-vertical-contours.svg" width="100%" alt="BlackGate logo over vertical contour lines"></a>
+      <a href="https://blackgateofficialwebsite.onrender.com/"><img src="https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/fe078568cca5ede36b3d9d3c7ceb635cf4137452/blackgate-vertical-contours.svg" width="100%" alt="BlackGate logo over vertical contour lines"></a><br>
+      <img src="https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/0646c1731f144a090ce316a7a0909be6a29024c5/blackgate-vibe-coder.svg" width="207" alt="Vibe Coder badge">
     </td>
   </tr>
 </table>
@@ -52,8 +53,6 @@ I also work on quotation and booking flows, product catalog updates, motion grap
 ![HTML5, CSS3, JavaScript, C++, Android, and Git.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/4fc5f7212efd568c15e439c95f21f1113a36f9e4/blackgate-tech-stack.svg)
 
 `GitHub` · `VS Code` · `Render` · `cPanel` · `Canva` · `CapCut` · `Alight Motion` · `Miro`
-
-![Vibe Coder badge](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/0646c1731f144a090ce316a7a0909be6a29024c5/blackgate-vibe-coder.svg)
 
 ## ◫ GitHub stats
 
