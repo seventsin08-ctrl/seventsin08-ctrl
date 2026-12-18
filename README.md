@@ -37,6 +37,38 @@
 | [Tactical AI](https://github.com/seventsin08-ctrl/Tactical-AI) | A JavaScript game where the opponent learns as you play. |
 
 
-## GitHub activity
+## ◈ Connect
 
-[See my contribution graph and recent activity](https://github.com/seventsin08-ctrl?tab=overview#contribution-activity).
+[💻 GitHub](https://github.com/seventsin08-ctrl) &nbsp; · &nbsp; [🌐 BlackGate website & inquiries](https://blackgateofficialwebsite.onrender.com/) &nbsp; · &nbsp; [📁 Repositories](https://github.com/seventsin08-ctrl?tab=repositories)
+
+## ⌘ Skills
+
+![Skills: web development, Android projects, UI/UX, business tools, workflow design, QA, sales, client outreach, lead qualification, Meta Ads, catalog setup, team leadership, video editing, motion design, scriptwriting, branding, videography, music and voice.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/008e2317588e7f8ae6cba52d110e84ddff85be02/blackgate-skill-grid.svg)
+
+I also work on quotation and booking flows, product catalog updates, motion graphics, and content planning.
+
+## ▦ Tech stack
+
+![HTML5, CSS3, JavaScript, C++, Android, and Git.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/4fc5f7212efd568c15e439c95f21f1113a36f9e4/blackgate-tech-stack.svg)
+
+`GitHub` · `VS Code` · `Render` · `cPanel` · `Canva` · `CapCut` · `Alight Motion` · `Miro`
+
+## ◫ GitHub stats
+
+![Public contributions, active streak, and longest streak, based on the displayed GitHub calendar.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/548f0aeb6226753ee9cc912814d9bb75d2fd91bd/blackgate-github-stats.svg)
+
+## ↗ Activity graph
+
+![Weekly contribution totals from my public GitHub profile.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/9b6cecebbe1564d66ec7256dffe77fc663739961/blackgate-activity-graph.svg)
+
+## ▥ Commit activity
+
+![Public GitHub contribution calendar heatmap, including activity beyond commits.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/014e06448c8deea783c5f2e97be064a9f750525e/blackgate-commit-activity.svg)
+
+The cards are a snapshot from December 18, 2026. [See the live GitHub contribution calendar](https://github.com/seventsin08-ctrl#contribution-activity).
+
+## ★ Philosophy
+
+> **Building BlackGate that actually helps people.**
+>
+> Start by listening. Build something that makes the everyday work easier.
