@@ -1,23 +1,28 @@
-![John Mujal | BlackGate developer portfolio](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/83dd5e95449f53e23afbd20c23ce85db50ebba84/blackgate-profile.svg)
+![Cinematic grayscale BlackGate banner](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/839501b33af3930dcd30dbbb3539517aca789091/blackgate-editorial-hero.svg)
 
-## About me
+<p align="center">
+  <a href="https://blackgateofficialwebsite.onrender.com/"><kbd>BLACKGATE SITE ↗</kbd></a>
+  &nbsp; <a href="https://github.com/seventsin08-ctrl?tab=repositories"><kbd>REPOSITORIES ↗</kbd></a>
+  &nbsp; <a href="#featured-projects"><kbd>FEATURED WORK ↓</kbd></a>
+</p>
 
-<a href="https://blackgateofficialwebsite.onrender.com/"><img align="right" width="128" src="./blackgate-logo.svg" alt="BlackGate BG logo — visit the official website"></a>
+<table width="100%">
+  <tr>
+    <th colspan="2" align="left">Hey, I’m John Mujal.</th>
+  </tr>
+  <tr>
+    <td width="75%" valign="middle">
+      <strong>Owner &amp; developer at BlackGate</strong><br><br>
+      I build websites, Android apps, and business tools that help small teams handle bookings, orders, and everyday work.<br><br>
+      <code>HTML</code> &nbsp; <code>CSS</code> &nbsp; <code>JavaScript</code> &nbsp; <code>Android</code>
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <a href="https://blackgateofficialwebsite.onrender.com/"><img src="./blackgate-logo.svg" width="124" alt="Official BlackGate BG logo"></a>
+    </td>
+  </tr>
+</table>
 
-I’m **John Mujal**, owner and developer at **BlackGate**. I build websites, Android apps, and tools that help small businesses handle bookings, orders, and everyday work.
-
-```text
-ROLE      Owner & Developer · BlackGate
-BUILDING  Websites · Android apps · Business tools
-```
-
-## Connect
-
-**[Visit the official BlackGate website](https://blackgateofficialwebsite.onrender.com/)** · [Browse my GitHub repositories](https://github.com/seventsin08-ctrl?tab=repositories)
-
-## Tech stack
-
-`HTML` · `CSS` · `JavaScript` · `Android`
+---
 
 ## Featured projects
 
@@ -27,7 +32,6 @@ BUILDING  Websites · Android apps · Business tools
 | [Apple Launcher](https://github.com/seventsin08-ctrl/APPLE-LUNCHER-18-PRO-MAX-LUNCHER) | A customizable Android launcher with themes and a Dynamic Island-inspired interface. |
 | [Tactical AI](https://github.com/seventsin08-ctrl/Tactical-AI) | A JavaScript game where the opponent learns as you play. |
 
-[Browse all repositories](https://github.com/seventsin08-ctrl?tab=repositories)
 
 ## GitHub activity
 
