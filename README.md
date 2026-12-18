@@ -55,17 +55,17 @@ I also work on quotation and booking flows, product catalog updates, motion grap
 
 ## ◫ GitHub stats
 
-![Public contributions, active streak, and longest streak, based on the displayed GitHub calendar.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/548f0aeb6226753ee9cc912814d9bb75d2fd91bd/blackgate-github-stats.svg)
+![Public contributions, active streak, and longest streak, based on the displayed GitHub calendar.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/main/blackgate-github-stats.svg)
 
 ## ↗ Activity graph
 
-![Weekly contribution totals from my public GitHub profile.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/9b6cecebbe1564d66ec7256dffe77fc663739961/blackgate-activity-graph.svg)
+![Weekly contribution totals from my public GitHub profile.](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/main/blackgate-activity-graph.svg)
 
 ## ▥ Commit activity
 
 ![Animated arcade maze on my public GitHub contribution calendar](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/main/blackgate-contribution-maze.svg)
 
-The maze redraws from my public GitHub calendar. The stats and weekly graph above are a December 18, 2026 snapshot. [See my live contribution calendar](https://github.com/seventsin08-ctrl#contribution-activity).
+The stats, weekly graph, and maze refresh daily from my public GitHub contribution calendar. [See my live contribution calendar](https://github.com/seventsin08-ctrl#contribution-activity).
 
 ## ★ Philosophy
 
