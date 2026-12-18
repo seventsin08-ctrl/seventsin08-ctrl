@@ -1,4 +1,4 @@
-![John Mujal | BlackGate developer portfolio](./blackgate-profile.svg)
+![John Mujal | BlackGate developer portfolio](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/83dd5e95449f53e23afbd20c23ce85db50ebba84/blackgate-profile.svg)
 
 ## About me
 
