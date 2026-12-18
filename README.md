@@ -1,4 +1,4 @@
-![BlackGate: animated grayscale skyline](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/2384c22b62aa19f984559bb84768e00ada73c8b9/blackgate-moving-skyline.svg)
+![Cinematic grayscale BlackGate banner](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/839501b33af3930dcd30dbbb3539517aca789091/blackgate-editorial-hero.svg)
 
 <table width="100%">
   <tr>
@@ -23,7 +23,7 @@
   </tr>
 </table>
 
-<img src="./blackgate-silver-divider.svg" width="100%" alt="">
+<img src="https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/28c4e97a5b90a5b58f377892183ad7712ac555f8/blackgate-skyline-divider.svg" width="100%" alt="">
 
 ## Featured projects
 
