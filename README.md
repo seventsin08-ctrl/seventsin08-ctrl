@@ -40,7 +40,9 @@
 
 ## ◈ Connect
 
-[💻 GitHub](https://github.com/seventsin08-ctrl) &nbsp; · &nbsp; [🌐 BlackGate website & inquiries](https://blackgateofficialwebsite.onrender.com/) &nbsp; · &nbsp; [📁 Repositories](https://github.com/seventsin08-ctrl?tab=repositories) &nbsp; · &nbsp; [Support Black Gate on Ko-fi](https://ko-fi.com/blackgatesupport)
+[💻 GitHub](https://github.com/seventsin08-ctrl) &nbsp; · &nbsp; [🌐 BlackGate website & inquiries](https://blackgateofficialwebsite.onrender.com/) &nbsp; · &nbsp; [📁 Repositories](https://github.com/seventsin08-ctrl?tab=repositories)
+
+<a href="https://ko-fi.com/blackgatesupport"><img src="https://raw.githubusercontent.com/seventsin08-ctrl/BLANK-CANVA-S/4d99b4dd62c7816426cf267e7be0d827ae22cdfc/docs/readme/ko-fi-support.svg" width="162" height="28" alt="Support Black Gate on Ko-fi" /></a>
 
 ## ⌘ Skills
 
