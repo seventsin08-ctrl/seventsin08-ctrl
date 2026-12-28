@@ -1,5 +1,7 @@
 ![BlackGate monogram with tech pioneers in a fictional grayscale painting](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/93066f79c1222d6bda31dc3f46782547bdfd0f83/blackgate-tech-pioneers-hero.svg)
 
+<a href="https://ko-fi.com/blackgatesupport"><img src="blackgate-kofi-banner.svg" width="960" alt="Support Black Gate on Ko-fi. Help me keep building and improving my apps." /></a>
+
 <table width="100%">
   <tr>
     <td colspan="2" align="center">
@@ -41,8 +43,6 @@
 ## ◈ Connect
 
 [💻 GitHub](https://github.com/seventsin08-ctrl) &nbsp; · &nbsp; [🌐 BlackGate website & inquiries](https://blackgateofficialwebsite.onrender.com/) &nbsp; · &nbsp; [📁 Repositories](https://github.com/seventsin08-ctrl?tab=repositories)
-
-<a href="https://ko-fi.com/blackgatesupport"><img src="https://raw.githubusercontent.com/seventsin08-ctrl/BLANK-CANVA-S/4d99b4dd62c7816426cf267e7be0d827ae22cdfc/docs/readme/ko-fi-support.svg" width="162" height="28" alt="Support Black Gate on Ko-fi" /></a>
 
 ## ⌘ Skills
 
