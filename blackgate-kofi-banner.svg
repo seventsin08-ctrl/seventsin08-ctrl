@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Support Black Gate on Ko-fi</title>
+  <desc id="desc">Help me keep building and improving my apps.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#282e39"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="958" height="238" rx="22"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="958" height="238" rx="22" fill="url(#backdrop)" stroke="#53616e" stroke-width="2"/>
+  <g clip-path="url(#card)" fill="none" stroke="#6d8d9e" opacity=".25">
+    <path d="M748 240 840 0m-48 240L884 0m-48 240L928 0m-48 240L972 0m-48 240L1016 0"/>
+    <path d="M742 196h218M755 162h205M768 128h192M781 94h179M794 60h166" stroke-opacity=".35"/>
+    <path d="M773 174 859 86h49l-86 88Z" fill="#263747" stroke-width="2"/>
+    <path d="m836 168 72-74m-94 74 72-74" stroke="#13bfe8"/>
+  </g>
+  <g transform="translate(48 54) scale(5.5)">
+  <circle cx="12" cy="12" r="11.5" fill="#13bfe8"/>
+  <path d="M5 6.8h11.8a4.2 4.2 0 0 1 0 8.4h-.4v.6c0 1.2-.9 2.1-2.1 2.1H6.2c-1.2 0-2.1-.9-2.1-2.1V7.7c0-.5.4-.9.9-.9Z" fill="#fff" stroke="#171717" stroke-width=".9"/>
+  <path d="M16.4 9h.5a2 2 0 1 1 0 4h-.5Z" fill="#13bfe8" stroke="#171717" stroke-width=".8"/>
+  <path d="M10 15.4 7.4 13a1.83 1.83 0 0 1 2.6-2.6 1.83 1.83 0 0 1 2.6 2.6Z" fill="#ff5269"/>
+  </g>
+  <g font-family="DejaVu Sans,Arial,sans-serif">
+    <text x="220" y="92" fill="#f6fcff" font-size="48" font-weight="700">Support Black Gate</text>
+    <text x="222" y="132" fill="#c8dce5" font-size="25">Help me keep building and improving my apps.</text>
+    <rect x="222" y="157" width="222" height="46" rx="23" fill="#13bfe8"/>
+    <text x="244" y="187" fill="#08222e" font-size="22" font-weight="700">Tip on Ko-fi</text>
+    <path d="M400 180h16m-7-7 7 7-7 7" fill="none" stroke="#08222e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
