@@ -1,6 +1,6 @@
 ![BlackGate monogram with tech pioneers in a fictional grayscale painting](https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/93066f79c1222d6bda31dc3f46782547bdfd0f83/blackgate-tech-pioneers-hero.svg)
 
-<a href="https://ko-fi.com/blackgatesupport"><img src="blackgate-kofi-banner.svg" width="960" alt="Support Black Gate on Ko-fi. Help me keep building and improving my apps." /></a>
+<a href="https://ko-fi.com/blackgatesupport"><img src="https://raw.githubusercontent.com/seventsin08-ctrl/seventsin08-ctrl/2bc441833fb8ff56bf7e53aca76c708861301515/blackgate-kofi-banner.svg" width="960" alt="Support Black Gate on Ko-fi. Help me keep building and improving my apps." /></a>
 
 <table width="100%">
   <tr>
